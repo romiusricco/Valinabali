@@ -1,0 +1,101 @@
+.header {
+    background: linear-gradient(180deg, #6e48db 0%, #9e5fc4 100%);
+    padding-top: 15px;
+}
+
+.header__top {
+    display: flex;
+    align-items: center;
+    padding-bottom: 15px;
+}
+
+.header__nav-list,
+.header__menu-list {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header__nav-list {
+    gap: 30px;
+}
+
+.header__menu-list {
+    gap: 29px;
+    padding: 15px 0;
+}
+
+.header__nav-link,
+.header__city-link,
+.header__menu-link {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 20px;
+    text-decoration: none;
+}
+
+.header__nav-link--active {
+    text-decoration: underline;
+}
+
+.header__logo-link {
+    display: flex;
+    align-items: center;
+    margin: 0 165px;
+}
+
+.header__actions {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.header__city-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header__city-text--underline {
+    text-decoration: underline;
+}
+
+.header__favorite-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.burger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-left: -10px;
+}
+
+.burger__icon {
+    display: block;
+}
+
+.header__divider {
+    height: 2px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.header__menu-link {
+    white-space: nowrap;
+}

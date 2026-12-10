@@ -11,7 +11,76 @@
 
 <body>
   <!-- Шапка проекта -->
-
+  <header class="header">
+    <div class="container">
+      <div class="header__top">
+        <nav class="header__nav" aria-label="Основная навигация">
+          <ul class="header__nav-list">
+            <li class="header__nav-item">
+              <a class="header__nav-link" href="#">О турагентстве</a>
+            </li>
+            <li class="header__nav-item">
+              <a class="header__nav-link" href="#">Безопасность</a>
+            </li>
+            <li class="header__nav-item">
+              <a class="header__nav-link header__nav-link--active" href="#">Галерея</a>
+            </li>
+          </ul>
+        </nav>
+        <a class="header__logo-link" href="#" aria-label="Ссылка на главную">
+          <svg width="140" height="40">
+            <use href="images/sprite.svg#logo"></use>
+          </svg>
+        </a>
+        <div class="header__actions">
+          <a class="header__city-link" href="#">
+            <svg class="header__city-icon" width="17" height="21" aria-hidden="true">
+              <use href="images/sprite.svg#location"></use>
+            </svg>
+            <span class="header__city-text">Вылет из
+              <span class="header__city-text--underline">Новосибирска</span>
+            </span>
+          </a>
+          <button class="header__favorite-btn" type="button" aria-label="Избранное">
+            <svg width="22" height="20" aria-hidden="true">
+              <use href="images/sprite.svg#heart"></use>
+            </svg>
+          </button>
+          <button class="burger header__burger-btn" type="button" aria-label="Открыть меню">
+            <svg width="40" height="40" aria-hidden="true">
+              <use href="images/sprite.svg#burger"></use>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="header__divider"></div>
+      <nav class="header__menu" aria-label="Меню категорий отдыха">
+        <ul class="header__menu-list">
+          <li class="header__menu-item">
+            <a class="header__menu-link" href="#">Пляжный отдых</a>
+          </li>
+          <li class="header__menu-item">
+            <a class="header__menu-link" href="#">Отдых с детьми</a>
+          </li>
+          <li class="header__menu-item">
+            <a class="header__menu-link" href="#">Свадебное путешествие</a>
+          </li>
+          <li class="header__menu-item">
+            <a class="header__menu-link" href="#">Спокойный отдых</a>
+          </li>
+          <li class="header__menu-item">
+            <a class="header__menu-link" href="#">Экскурсионные туры</a>
+          </li>
+          <li class="header__menu-item">
+            <a class="header__menu-link" href="#">На берегу океана</a>
+          </li>
+          <li class="header__menu-item">
+            <a class="header__menu-link" href="#">Отдых в первый раз</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
   <main>
     <div class="breadcrumbs">
       <div class="container">
