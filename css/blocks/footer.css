@@ -10,6 +10,12 @@
   gap: 20px;
 }
 
+.footer__logo-link:focus-visible,
+.footer__info-tel:focus-visible {
+  outline: 2px solid #9e5fc4;
+  outline-offset: 4px;
+}
+
 .footer__info {
   display: flex;
   flex-direction: column;
@@ -22,11 +28,34 @@
   font-weight: 700;
   line-height: 36px;
   letter-spacing: -0.02em;
+  transition: color 0.2s ease;
+}
+
+.footer__info-tel:hover {
+  color: #c79ae0;
 }
 
 .footer__info-description {
-  color: rgba(255, 255, 255, 0.50);
+  color: rgba(255, 255, 255, 0.5);
   font-size: 14px;
   line-height: 18px;
-  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .footer__content {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 28px 0;
+  }
+
+  .footer__info-tel {
+    font-size: 24px;
+    line-height: 28px;
+  }
 }

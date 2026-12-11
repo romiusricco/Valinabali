@@ -1,16 +1,14 @@
 .gallery-nav {
     background-color: #ffffff;
     border-radius: 16px;
-    padding: 25px 25px 20px;
+    padding: 20px 15px;
 }
 
 .gallery-nav__list {
-    list-style: none;
-    margin: 0 0 25px 0;
-    padding: 0;
     display: flex;
     flex-direction: column;
     gap: 15px;
+    margin-bottom: 25px;
 }
 
 .gallery-nav__link {
@@ -20,13 +18,17 @@
     color: #242424;
     font-size: 16px;
     line-height: 20px;
-    text-decoration: none;
     transition: color 0.2s ease;
 }
 
 .gallery-nav__link:hover,
 .gallery-nav__link:focus-visible {
     color: #9e5fc4;
+}
+
+.gallery-nav__link:focus-visible {
+    outline: 2px solid #6e48db;
+    outline-offset: 3px;
 }
 
 .gallery-nav__link--active {
@@ -41,6 +43,19 @@
 }
 
 .gallery-nav__btn {
-    width: 100%;
+    width: 165px;
+}
 
+@media (max-width: 1000px) {
+    .gallery-nav__list {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery-nav__list {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }

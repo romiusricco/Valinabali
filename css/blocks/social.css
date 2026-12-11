@@ -1,10 +1,7 @@
 .social {
-  list-style: none;
-  padding: 0;
-  margin: 0;
   display: flex;
   justify-content: flex-end;
-  gap: 15px
+  gap: 15px;
 }
 
 .social__link {
@@ -14,11 +11,27 @@
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  border: 1px solid rgba(158, 95, 196, 0.50);
+  border: 1px solid rgba(158, 95, 196, 0.5);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.social__link:hover {
+  border-color: #9e5fc4;
+  background-color: rgba(158, 95, 196, 0.16);
+}
+
+.social__link:focus-visible {
+  outline: 2px solid #9e5fc4;
+  outline-offset: 3px;
 }
 
 .social__link svg {
   width: 18px;
   height: 18px;
-  flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+  .social {
+    justify-content: center;
+  }
 }

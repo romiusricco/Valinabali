@@ -23,11 +23,11 @@
               <a class="header__nav-link" href="#">Безопасность</a>
             </li>
             <li class="header__nav-item">
-              <a class="header__nav-link header__nav-link--active" href="#">Галерея</a>
+              <a class="header__nav-link header__nav-link--active" href="#" aria-current="page">Галерея</a>
             </li>
           </ul>
         </nav>
-        <a class="header__logo-link" href="#" aria-label="Ссылка на главную">
+        <a class="header__logo-link" href="#" aria-label="Valinabali — на главную">
           <svg width="140" height="40" aria-hidden="true">
             <use href="images/sprite.svg#logo"></use>
           </svg>
@@ -37,8 +37,7 @@
             <svg class="header__city-icon" width="17" height="21" aria-hidden="true">
               <use href="images/sprite.svg#location"></use>
             </svg>
-            <span class="header__city-text">Вылет из&nbsp;<span
-                class="header__city-text--underline">Новосибирска</span></span>
+            <span class="header__city-text">Вылет из&nbsp;<span class="header__city-point">Новосибирска</span></span>
           </a>
           <button class="header__favorite-btn" type="button" aria-label="Избранное">
             <svg width="22" height="20" aria-hidden="true">
@@ -53,7 +52,7 @@
         </div>
       </div>
       <div class="header__divider"></div>
-      <nav class="header__menu" aria-label="Меню категорий отдыха">
+      <nav class="header__menu" aria-label="Категории отдыха">
         <ul class="header__menu-list">
           <li class="header__menu-item"><a class="header__menu-link" href="#">Пляжный отдых</a></li>
           <li class="header__menu-item"><a class="header__menu-link" href="#">Отдых с&nbsp;детьми</a></li>
@@ -68,76 +67,98 @@
   </header>
 
   <main>
-    <section class="breadcrumbs" aria-label="Хлебные крошки">
+    <section class="breadcrumbs">
       <div class="container">
-        <ul class="breadcrumbs__list">
-          <li class="breadcrumbs__item">
-            <a class="breadcrumbs__link" href="#">Главная</a>
-          </li>
-          <li class="breadcrumbs__item">
-            <span class="breadcrumbs__link breadcrumbs__link--active" aria-current="page">Галерея</span>
-          </li>
-        </ul>
+        <h2 class="visually-hidden">Хлебные крошки</h2>
+        <nav class="breadcrumbs__nav" aria-label="Хлебные крошки">
+          <ul class="breadcrumbs__list">
+            <li class="breadcrumbs__item">
+              <a class="breadcrumbs__link" href="#">Главная</a>
+            </li>
+            <li class="breadcrumbs__item">
+              <span class="breadcrumbs__link breadcrumbs__link--active" aria-current="page">Галерея</span>
+            </li>
+          </ul>
+        </nav>
       </div>
     </section>
 
     <!-- Галерея фотографий -->
     <section class="gallery">
       <div class="container">
-        <h2 class="visually-hidden">Галерея фотографий направлений</h2>
+        <h1 class="visually-hidden">Галерея фотографий направлений</h1>
         <div class="gallery__content">
           <div class="gallery__main">
             <div class="gallery__grid">
               <figure class="card card--pos-1">
-                <img class="card__image" src="images/galata_stambul.jpg" width="500" height="300"
-                  alt="Галатская башня над кварталами Стамбула">
+                <a class="card__link" href="#">
+                  <img class="card__image" src="images/galata_stambul.jpg" width="500" height="300"
+                    alt="Галатская башня над кварталами Стамбула">
+                </a>
                 <figcaption class="card__caption">Галата, Стамбул</figcaption>
               </figure>
               <figure class="card card--pos-2">
-                <img class="card__image" src="images/rice_bali.jpg" width="365" height="300"
-                  alt="Зелёные рисовые террасы среди пальм">
+                <a class="card__link" href="#">
+                  <img class="card__image" src="images/rice_bali.jpg" width="365" height="300"
+                    alt="Зелёные рисовые террасы среди пальм">
+                </a>
                 <figcaption class="card__caption">Рисовые террасы, Тегалаланг, Бали</figcaption>
               </figure>
               <figure class="card card--pos-3">
-                <img class="card__image" src="images/night_stambul.jpg" width="365" height="410"
-                  alt="Ночная подсветка мечети и огни на воде Босфора">
+                <a class="card__link" href="#">
+                  <img class="card__image" src="images/night_stambul.jpg" width="365" height="410"
+                    alt="Ночная подсветка мечети и&nbsp;огни на&nbsp;воде Босфора">
+                </a>
                 <figcaption class="card__caption">Волшебные арабские ночи в&nbsp;Стамбуле</figcaption>
               </figure>
               <figure class="card card--pos-4">
-                <img class="card__image" src="images/nusa_penida.jpg" width="240" height="240"
-                  alt="Бирюзовая вода и скалы у пляжа">
+                <a class="card__link" href="#">
+                  <img class="card__image" src="images/nusa_penida.jpg" width="240" height="240"
+                    alt="Бирюзовая вода и&nbsp;скалы у&nbsp;пляжа">
+                </a>
                 <figcaption class="card__caption">Пляж и&nbsp;скалы в&nbsp;Нуса Пенида</figcaption>
               </figure>
               <figure class="card card--pos-5">
-                <img class="card__image" src="images/sunset_maldive.jpg" width="240" height="240"
-                  alt="Пальмы на фоне розового закатного неба">
+                <a class="card__link" href="#">
+                  <img class="card__image" src="images/sunset_maldive.jpg" width="240" height="240"
+                    alt="Пальмы на&nbsp;фоне розового закатного неба">
+                </a>
                 <figcaption class="card__caption">Закат, Мальдивы</figcaption>
               </figure>
               <figure class="card card--pos-6">
-                <img class="card__image" src="images/abu-dabi.jpg" width="500" height="300"
-                  alt="Белоснежная мечеть с золотой подсветкой арок">
+                <a class="card__link" href="#">
+                  <img class="card__image" src="images/abu-dabi.jpg" width="500" height="300"
+                    alt="Белоснежная мечеть с&nbsp;золотой подсветкой арок">
+                </a>
                 <figcaption class="card__caption">Архитектура, Абу-Даби</figcaption>
               </figure>
               <figure class="card card--pos-7">
-                <img class="card__image" src="images/dubai.jpg" width="365" height="490"
-                  alt="Вид сверху на отель-парус и искусственные острова">
+                <a class="card__link" href="#">
+                  <img class="card__image" src="images/dubai.jpg" width="365" height="490"
+                    alt="Вид сверху на&nbsp;отель-парус и&nbsp;искусственные острова">
+                </a>
                 <figcaption class="card__caption">Дубай</figcaption>
               </figure>
               <figure class="card card--pos-8">
-                <img class="card__image" src="images/fanom_tailand.jpg" width="240" height="320"
-                  alt="Обезьяна среди стеблей бамбука">
+                <a class="card__link" href="#">
+                  <img class="card__image" src="images/fanom_tailand.jpg" width="240" height="320"
+                    alt="Обезьяна среди стеблей бамбука">
+                </a>
                 <figcaption class="card__caption">Район Фаном, Сураттхани, Таиланд</figcaption>
               </figure>
               <figure class="card card--pos-9">
-                <img class="card__image" src="images/park_tailand.jpg" width="240" height="320"
-                  alt="Лодка на изумрудном озере среди карстовых скал">
-                <figcaption class="card__caption">Национальный парк Као Сок, Таиланд</figcaption>
+                <a class="card__link" href="#">
+                  <img class="card__image" src="images/park_tailand.jpg" width="240" height="320"
+                    alt="Лодка на&nbsp;изумрудном озере среди карстовых скал">
+                </a>
+                <figcaption class="card__caption">Национальный парк Као&nbsp;Сок, Таиланд</figcaption>
               </figure>
             </div>
             <button class="btn btn--outline gallery__show-more" type="button">Показать ещё</button>
           </div>
 
-          <aside class="gallery-nav" aria-label="Навигация по галерее">
+          <nav class="gallery-nav" aria-labelledby="gallery-nav-title">
+            <h2 class="visually-hidden" id="gallery-nav-title">Фильтр галереи по&nbsp;странам</h2>
             <ul class="gallery-nav__list">
               <li class="gallery-nav__item">
                 <a class="gallery-nav__link gallery-nav__link--active" href="#" aria-current="true">
@@ -221,7 +242,7 @@
               </li>
             </ul>
             <button class="btn btn--primary gallery-nav__btn" type="button">Подобрать туры</button>
-          </aside>
+          </nav>
         </div>
       </div>
     </section>
@@ -230,7 +251,7 @@
   <footer class="footer">
     <div class="container">
       <div class="footer__content">
-        <a class="footer__logo-link" href="#" aria-label="Ссылка на главную">
+        <a class="footer__logo-link" href="#" aria-label="Valinabali — на главную">
           <svg width="140" height="40" aria-hidden="true">
             <use href="images/sprite.svg#logo"></use>
           </svg>
@@ -240,16 +261,16 @@
           <p class="footer__info-description">ежедневно с&nbsp;10:00 до&nbsp;21:00</p>
         </div>
         <ul class="social">
-          <li class="social__list">
-            <a class="social__link" href="#" aria-label="Ссылка на YouTube">
-              <svg width="20" height="20" aria-hidden="true">
+          <li class="social__item">
+            <a class="social__link" href="#" aria-label="Мы на YouTube">
+              <svg aria-hidden="true">
                 <use href="images/sprite.svg#youtube"></use>
               </svg>
             </a>
           </li>
-          <li class="social__list">
-            <a class="social__link" href="#" aria-label="Ссылка на ВКонтакте">
-              <svg width="20" height="20" aria-hidden="true">
+          <li class="social__item">
+            <a class="social__link" href="#" aria-label="Мы во ВКонтакте">
+              <svg aria-hidden="true">
                 <use href="images/sprite.svg#vk"></use>
               </svg>
             </a>

@@ -9,11 +9,6 @@
     align-items: start;
 }
 
-.gallery__main {
-    display: flex;
-    flex-direction: column;
-}
-
 .gallery__grid {
     display: grid;
     grid-template-columns: repeat(7, 1fr);
@@ -21,11 +16,6 @@
     column-gap: 20px;
     row-gap: 0;
     margin-bottom: 20px;
-}
-
-.card {
-    margin: 0;
-    min-width: 0;
 }
 
 .card--pos-1 {
@@ -73,13 +63,27 @@
     grid-row: 97 / 133;
 }
 
+.card__link {
+    display: block;
+    margin-bottom: 5px;
+    border-radius: 8px;
+    transition: filter 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card__link:focus-visible {
+    outline: 2px solid #6e48db;
+    outline-offset: 3px;
+}
+
+.card:hover .card__link,
+.card__link:focus-visible {
+    filter: brightness(1.06) saturate(1.08);
+    box-shadow: 0 10px 28px rgba(110, 72, 219, 0.28);
+}
+
 .card__image {
     width: 100%;
     border-radius: 8px;
-    display: block;
-    object-fit: cover;
-    margin-bottom: 5px;
-    transition: filter 0.25s ease, box-shadow 0.25s ease;
 }
 
 .card--pos-1 .card__image,
@@ -106,17 +110,11 @@
     height: 320px;
 }
 
-.card:hover .card__image {
-    filter: brightness(1.06) saturate(1.08);
-    box-shadow: 0 10px 28px rgba(110, 72, 219, 0.28);
-}
-
 .card__caption {
     color: rgba(36, 36, 36, 0.5);
     text-align: right;
     font-size: 13px;
     line-height: 15px;
-
     transition: color 0.25s ease;
 }
 
@@ -139,34 +137,22 @@
         row-gap: 20px;
     }
 
-    .card--pos-1,
-    .card--pos-2,
-    .card--pos-3,
-    .card--pos-4,
-    .card--pos-5,
-    .card--pos-6,
-    .card--pos-7,
-    .card--pos-8,
-    .card--pos-9 {
+    .card {
         grid-column: auto;
         grid-row: auto;
     }
 
-    .card--pos-1 .card__image,
-    .card--pos-2 .card__image,
-    .card--pos-3 .card__image,
-    .card--pos-4 .card__image,
-    .card--pos-5 .card__image,
-    .card--pos-6 .card__image,
-    .card--pos-7 .card__image,
-    .card--pos-8 .card__image,
-    .card--pos-9 .card__image {
+    .card .card__image {
         height: auto;
         aspect-ratio: 4 / 3;
     }
 }
 
 @media (max-width: 600px) {
+    .gallery {
+        margin-bottom: 48px;
+    }
+
     .gallery__grid {
         grid-template-columns: 1fr;
     }

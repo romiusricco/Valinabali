@@ -4,12 +4,10 @@
     justify-content: center;
     height: 46px;
     padding: 0 28px;
-    border: none;
     border-radius: 60px;
     font-size: 14px;
     font-weight: 500;
     line-height: 18px;
-    cursor: pointer;
     transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -19,7 +17,6 @@
 }
 
 .btn--outline {
-    background-color: transparent;
     border: 1px solid #9e5fc4;
     color: #9e5fc4;
 }

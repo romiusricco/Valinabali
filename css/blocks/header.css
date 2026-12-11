@@ -1,4 +1,7 @@
 .header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
     background: linear-gradient(180deg, #6e48db 0%, #9e5fc4 100%);
     padding-top: 15px;
 }
@@ -12,9 +15,6 @@
 .header__nav-list,
 .header__menu-list {
     display: flex;
-    list-style: none;
-    margin: 0;
-    padding: 0;
 }
 
 .header__nav-list {
@@ -33,16 +33,29 @@
     font-size: 15px;
     font-weight: 500;
     line-height: 20px;
-    text-decoration: none;
 }
 
-.header__nav-link--active {
+.header__nav-link:hover,
+.header__menu-link:hover,
+.header__city-link:hover {
+    text-decoration: underline;
+}
+
+.header__nav-link:focus-visible,
+.header__menu-link:focus-visible,
+.header__city-link:focus-visible,
+.header__logo-link:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 4px;
+}
+
+.header__nav-link--active,
+.header__city-point {
     text-decoration: underline;
 }
 
 .header__logo-link {
-    display: flex;
-    align-items: center;
+    display: block;
     margin: 0 165px;
 }
 
@@ -58,37 +71,30 @@
     gap: 8px;
 }
 
-.header__city-text--underline {
-    text-decoration: underline;
-}
-
-.header__favorite-btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    padding: 0;
-    background: none;
-    border: none;
-    cursor: pointer;
-}
-
+.header__favorite-btn,
 .burger {
     display: flex;
     align-items: center;
     justify-content: center;
     width: 40px;
     height: 40px;
-    padding: 0;
-    background: none;
-    border: none;
-    cursor: pointer;
-    margin-left: -10px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
 }
 
-.burger__icon {
-    display: block;
+.header__favorite-btn:hover,
+.burger:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.header__favorite-btn:focus-visible,
+.burger:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+}
+
+.header__burger-btn {
+    margin-left: -10px;
 }
 
 .header__divider {
@@ -98,4 +104,60 @@
 
 .header__menu-link {
     white-space: nowrap;
+}
+
+@media (max-width: 1240px) {
+    .header__logo-link {
+        margin: 0 40px;
+    }
+
+    .header__menu-list {
+        flex-wrap: wrap;
+        gap: 10px 24px;
+    }
+
+    .header__menu-link {
+        white-space: normal;
+    }
+}
+
+@media (max-width: 940px) {
+    .header__top {
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .header__logo-link {
+        order: -1;
+        margin: 0;
+    }
+
+    .header__actions {
+        margin-left: auto;
+        gap: 16px;
+    }
+
+    .header__nav {
+        flex-basis: 100%;
+        order: 1;
+    }
+
+    .header__nav-list {
+        flex-wrap: wrap;
+        gap: 10px 22px;
+    }
+}
+
+@media (max-width: 560px) {
+    .header__city-text {
+        font-size: 14px;
+    }
+
+    .header__actions {
+        gap: 8px;
+    }
+
+    .header__burger-btn {
+        margin-left: 0;
+    }
 }
