@@ -7,7 +7,10 @@
 
 /* Blocks */
 /* ------------------------------------ */
+@import "blocks/btn.css";
 @import "blocks/header.css";
+@import "blocks/breadcrumbs.css";
+@import "blocks/gallery.css";
+@import "blocks/gallery-nav.css";
 @import "blocks/footer.css";
 @import "blocks/social.css";
-@import "blocks/breadcrumbs.css";
