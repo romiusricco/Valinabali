@@ -57,21 +57,3 @@ button {
   color: inherit;
   cursor: pointer;
 }
-
-::-webkit-scrollbar {
-  width: 10px;
-  height: 10px;
-}
-
-::-webkit-scrollbar-track {
-  background: #ece9f5;
-}
-
-::-webkit-scrollbar-thumb {
-  background: #9e5fc4;
-  border-radius: 6px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: #6e48db;
-}

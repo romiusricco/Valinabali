@@ -16,15 +16,6 @@
   line-height: 18px;
 }
 
-.breadcrumbs__link:hover {
-  color: #9e5fc4;
-}
-
-.breadcrumbs__link:focus-visible {
-  outline: 2px solid #6e48db;
-  outline-offset: 3px;
-}
-
 .breadcrumbs__link--active {
   color: #a1a1a1;
 }

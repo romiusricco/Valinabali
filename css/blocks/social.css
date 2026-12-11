@@ -12,26 +12,10 @@
   height: 48px;
   border-radius: 50%;
   border: 1px solid rgba(158, 95, 196, 0.5);
-  transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
-.social__link:hover {
-  border-color: #9e5fc4;
-  background-color: rgba(158, 95, 196, 0.16);
-}
-
-.social__link:focus-visible {
-  outline: 2px solid #9e5fc4;
-  outline-offset: 3px;
-}
 
 .social__link svg {
   width: 18px;
   height: 18px;
-}
-
-@media (max-width: 900px) {
-  .social {
-    justify-content: center;
-  }
 }
