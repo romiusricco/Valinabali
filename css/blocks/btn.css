@@ -2,8 +2,12 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    height: 46px;
     padding: 0 28px;
+    border: none;
+    background: none;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
     border-radius: 60px;
     font-size: 14px;
     font-weight: 500;

@@ -1,8 +1,10 @@
 .social {
+  padding: 0;
+  margin: 0;
+  list-style: none;
   display: flex;
   justify-content: flex-end;
   gap: 15px;
-  margin-right: 10px;
 }
 
 .social__link {
@@ -17,6 +19,7 @@
 
 
 .social__link svg {
+  display: block;
   width: 18px;
   height: 18px;
 }
