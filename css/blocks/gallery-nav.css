@@ -1,7 +1,7 @@
 .gallery-nav {
     background-color: #ffffff;
     border-radius: 16px;
-    padding: 25px 20px 20px;
+    padding: 25px 25px 20px;
 }
 
 .gallery-nav__list {
@@ -20,12 +20,8 @@
     color: #242424;
     font-size: 16px;
     line-height: 20px;
-    transition: color 0.2s ease;
-}
-
-.gallery-nav__link:hover,
-.gallery-nav__link:focus-visible {
-    color: #9e5fc4;
+    min-width: 0;
+    overflow-wrap: break-word;
 }
 
 .gallery-nav__link--active {
@@ -38,8 +34,4 @@
     width: 20px;
     height: 20px;
     flex-shrink: 0;
-}
-
-.gallery-nav__btn {
-    width: 165px;
 }

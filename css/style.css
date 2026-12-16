@@ -9,8 +9,10 @@
 /* ------------------------------------ */
 @import "blocks/btn.css";
 @import "blocks/header.css";
+@import "blocks/burger.css";
 @import "blocks/breadcrumbs.css";
 @import "blocks/gallery.css";
+@import "blocks/card.css";
 @import "blocks/gallery-nav.css";
 @import "blocks/footer.css";
 @import "blocks/social.css";

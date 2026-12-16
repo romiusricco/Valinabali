@@ -2,7 +2,8 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 0 28px;
+    width: 100%;
+    padding: 14px 28px;
     border: none;
     background: none;
     font: inherit;
@@ -12,12 +13,6 @@
     font-size: 14px;
     font-weight: 500;
     line-height: 18px;
-    transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
-}
-
-.btn:focus-visible {
-    outline: 2px solid #6e48db;
-    outline-offset: 3px;
 }
 
 .btn--outline {
@@ -25,16 +20,7 @@
     color: #9e5fc4;
 }
 
-.btn--outline:hover {
-    background-color: rgba(158, 95, 196, 0.08);
-}
-
 .btn--primary {
     background-color: #9e5fc4;
     color: #ffffff;
-}
-
-.btn--primary:hover {
-    background-color: #8b4bb0;
-    box-shadow: 0 8px 20px rgba(158, 95, 196, 0.35);
 }

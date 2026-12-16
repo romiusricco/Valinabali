@@ -1,0 +1,117 @@
+.gallery-card {
+    margin: 0;
+}
+
+.gallery-card__link {
+    display: block;
+    margin-bottom: 5px;
+    border-radius: 8px;
+}
+
+.gallery-card__image {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.gallery-card__caption {
+    color: rgba(36, 36, 36, 0.5);
+    text-align: right;
+    font-size: 13px;
+    line-height: 15px;
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+
+/* Позиционирование через span (высота блока / 10) */
+.gallery-card--pos-1 {
+    grid-column: 1 / 5;
+    grid-row: 1 / span 34;
+}
+
+.gallery-card--pos-2 {
+    grid-column: 5 / 8;
+    grid-row: 1 / span 34;
+}
+
+.gallery-card--pos-3 {
+    grid-column: 1 / 4;
+    grid-row: 35 / span 45;
+}
+
+.gallery-card--pos-4 {
+    grid-column: 4 / 6;
+    grid-row: 35 / span 28;
+}
+
+.gallery-card--pos-5 {
+    grid-column: 6 / 8;
+    grid-row: 35 / span 28;
+}
+
+.gallery-card--pos-6 {
+    grid-column: 4 / 8;
+    grid-row: 63 / span 34;
+}
+
+.gallery-card--pos-7 {
+    grid-column: 1 / 4;
+    grid-row: 80 / span 53;
+}
+
+.gallery-card--pos-8 {
+    grid-column: 4 / 6;
+    grid-row: 97 / span 36;
+}
+
+.gallery-card--pos-9 {
+    grid-column: 6 / 8;
+    grid-row: 97 / span 36;
+}
+
+/* Размеры изображений */
+.gallery-card--pos-1 .gallery-card__image,
+.gallery-card--pos-2 .gallery-card__image,
+.gallery-card--pos-6 .gallery-card__image {
+    height: 300px;
+}
+
+.gallery-card--pos-3 .gallery-card__image {
+    height: 410px;
+}
+
+.gallery-card--pos-4 .gallery-card__image,
+.gallery-card--pos-5 .gallery-card__image {
+    height: 240px;
+}
+
+.gallery-card--pos-7 .gallery-card__image {
+    height: 490px;
+}
+
+.gallery-card--pos-8 .gallery-card__image,
+.gallery-card--pos-9 .gallery-card__image {
+    height: 320px;
+}
+/* Фичи develop: hover, focus, transition */
+.gallery-card__link {
+    transition: filter 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gallery-card__link:focus-visible {
+    outline: 2px solid #6e48db;
+    outline-offset: 3px;
+}
+
+.gallery-card:hover .gallery-card__link,
+.gallery-card__link:focus-visible {
+    filter: brightness(1.06) saturate(1.08);
+    box-shadow: 0 10px 28px rgba(110, 72, 219, 0.28);
+}
+
+.gallery-card__caption {
+    transition: color 0.25s ease;
+}
+
+.gallery-card:hover .gallery-card__caption {
+    color: rgba(36, 36, 36, 0.85);
+}
