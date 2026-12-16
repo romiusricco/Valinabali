@@ -56,4 +56,24 @@ images/
 ├── park_tailand.jpg
 ├── rice_bali.jpg
 └── sunset_maldive.jpg
+
+ Архитектура веток
+
+| Ветка           | Назначение             |
+| --------------- | ---------------------- |
+| `main`          | эталон исходника       |
+| `develop`       | рабочая ветка с фичами |
+| `portfolio`     | витрина + GitHub Pages |
+| `release/X.Y.Z` | ревью-версия без фичей |
+
+## О доработке
+
+Исходник находится в `base/original` (тег `original-source`).
+Детали изменений — в [CHANGES.md](./CHANGES.md).
+Сравнение: `compare/original-source...develop`.
+
+## Лицензия
+
+Лицензия не указана.
+
 ```
