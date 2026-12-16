@@ -77,3 +77,38 @@ images/
 Лицензия не указана.
 
 ```
+
+## Ссылки на ветки репозитория Valinabali
+
+### Ветки
+
+| Ветка           | URL                                                          |
+| --------------- | ------------------------------------------------------------ |
+| `main`          | https://github.com/romiusricco/Valinabali/tree/main          |
+| `develop`       | https://github.com/romiusricco/Valinabali/tree/develop       |
+| `portfolio`     | https://github.com/romiusricco/Valinabali/tree/portfolio     |
+| `release/1.0.1` | https://github.com/romiusricco/Valinabali/tree/release/1.0.1 |
+
+### Теги
+
+| Тег               | URL                                                            |
+| ----------------- | -------------------------------------------------------------- |
+| `original-source` | https://github.com/romiusricco/Valinabali/tree/original-source |
+| `v1.0.1`          | https://github.com/romiusricco/Valinabali/tree/v1.0.1          |
+
+### Сравнения (diff)
+
+| Что сравниваем           | URL                                                                               |
+| ------------------------ | --------------------------------------------------------------------------------- |
+| Исходник → develop       | https://github.com/romiusricco/Valinabali/compare/original-source...develop       |
+| Исходник → release/1.0.1 | https://github.com/romiusricco/Valinabali/compare/original-source...release/1.0.1 |
+| develop → release/1.0.1  | https://github.com/romiusricco/Valinabali/compare/develop...release/1.0.1         |
+| main → develop           | https://github.com/romiusricco/Valinabali/compare/main...develop                  |
+
+### GitHub Pages (portfolio)
+
+https://romiusricco.github.io/Valinabali/
+
+### Релизный архив
+
+https://github.com/romiusricco/Valinabali/archive/refs/tags/v1.0.1.zip
