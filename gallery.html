@@ -16,20 +16,19 @@
       <div class="header__top">
         <nav class="header__nav" aria-label="Основная навигация">
           <ul class="header__nav-list">
-            <li class="header__nav-item">
+            <li>
               <a class="header__nav-link" href="#">О&nbsp;турагентстве</a>
             </li>
-            <li class="header__nav-item">
+            <li>
               <a class="header__nav-link" href="#">Безопасность</a>
             </li>
-            <li class="header__nav-item">
-              <a class="header__nav-link header__nav-link--active" href="#" aria-current="page">Галерея</a>
+            <li>
+              <a class="header__nav-link" href="#" aria-current="page">Галерея</a>
             </li>
           </ul>
         </nav>
         <a class="header__logo-link" href="#" aria-label="Valinabali — на главную">
-          <svg xmlns="http://www.w3.org/2000/svg" width="140" height="40" viewBox="0 0 140 40" fill="none"
-            aria-hidden="true">
+          <svg width="140" height="40" fill="none" aria-hidden="true">
             <path d="M139.568 14.27V26H136.984V14.27H139.568Z" fill="white" />
             <path
               d="M131.1 14.27V23.042C131.1 23.3253 131.179 23.5406 131.338 23.688C131.496 23.8353 131.723 23.909 132.018 23.909H136.115L136.234 25.864C135.429 25.9546 134.585 26.0056 133.701 26.017C132.828 26.0396 131.955 26.051 131.083 26.051C130.233 26.051 129.587 25.8243 129.145 25.371C128.714 24.9063 128.499 24.317 128.499 23.603V14.27H131.1Z"
@@ -75,8 +74,7 @@
         </a>
         <div class="header__actions">
           <a class="header__city-link" href="#">
-            <svg class="header__city-icon" xmlns="http://www.w3.org/2000/svg" width="17" height="21" viewBox="0 0 17 21"
-              aria-hidden="true">
+            <svg class="header__city-icon" width="17" height="21" aria-hidden="true">
               <path
                 d="M8.34753 0C6.13364 0 4.01043 0.879465 2.44497 2.44492C0.87951 4.01038 4.52991e-05 6.1336 4.52991e-05 8.34749C-0.00682457 10.4248 0.767922 12.4287 2.17039 13.9612L7.95103 20.6861C8.00001 20.7434 8.06081 20.7894 8.12926 20.8209C8.19771 20.8524 8.27217 20.8688 8.34753 20.8688C8.42289 20.8688 8.49736 20.8524 8.56581 20.8209C8.63426 20.7894 8.69506 20.7434 8.74404 20.6861L14.5247 13.9612C15.9271 12.4287 16.7019 10.4248 16.695 8.34749C16.695 6.1336 15.8156 4.01038 14.2501 2.44492C12.6846 0.879465 10.5614 0 8.34753 0ZM13.7317 13.2829L8.34753 19.5488L2.9634 13.2882C2.00548 12.2432 1.37235 10.942 1.14122 9.54341C0.910088 8.14478 1.09095 6.70912 1.66176 5.41152C2.23256 4.11392 3.16863 3.01047 4.3558 2.23574C5.54297 1.46101 6.92994 1.04849 8.34753 1.04849C9.76513 1.04849 11.1521 1.46101 12.3393 2.23574C13.5264 3.01047 14.4625 4.11392 15.0333 5.41152C15.6041 6.70912 15.785 8.14478 15.5539 9.54341C15.3227 10.942 14.6896 12.2432 13.7317 13.2882V13.2829Z"
                 fill="white" />
@@ -87,13 +85,13 @@
             <span class="header__city-text">Вылет из&nbsp;<span class="header__city-point">Новосибирска</span></span>
           </a>
           <button class="header__favorite-btn" type="button" aria-label="Избранное">
-            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="20" viewBox="0 0 22 20" aria-hidden="true">
+            <svg width="22" height="20" aria-hidden="true">
               <path
                 d="M11 20C10.6868 20 10.3848 19.8841 10.1495 19.6734C9.26077 18.8794 8.40392 18.1331 7.64793 17.4749L7.64407 17.4714C5.42766 15.5415 3.5137 13.8747 2.18201 12.2329C0.693375 10.3974 0 8.65708 0 6.75591C0 4.90876 0.619858 3.20464 1.74527 1.95726C2.88411 0.695126 4.44676 0 6.14587 0C7.4158 0 8.57881 0.410249 9.60251 1.21926C10.1191 1.62762 10.5874 2.1274 11 2.71036C11.4127 2.1274 11.8809 1.62762 12.3977 1.21926C13.4214 0.410249 14.5844 0 15.8543 0C17.5532 0 19.1161 0.695126 20.2549 1.95726C21.3803 3.20464 22 4.90876 22 6.75591C22 8.65708 21.3068 10.3974 19.8182 12.2327C18.4865 13.8747 16.5727 15.5413 14.3566 17.4711C13.5993 18.1304 12.7411 18.8778 11.8503 19.6738C11.6152 19.8841 11.313 20 11 20ZM6.14587 1.31685C4.81099 1.31685 3.5847 1.86121 2.6926 2.84979C1.78723 3.85329 1.28856 5.24046 1.28856 6.75591C1.28856 8.35489 1.87015 9.78493 3.17415 11.3927C4.43451 12.9467 6.30919 14.5791 8.47978 16.4693L8.48381 16.4727C9.24265 17.1336 10.1029 17.8827 10.9982 18.6826C11.8988 17.8812 12.7604 17.1308 13.5207 16.469C15.6911 14.5788 17.5657 12.9467 18.826 11.3927C20.1299 9.78493 20.7114 8.35489 20.7114 6.75591C20.7114 5.24046 20.2128 3.85329 19.3074 2.84979C18.4155 1.86121 17.189 1.31685 15.8543 1.31685C14.8764 1.31685 13.9786 1.63448 13.1859 2.26083C12.4794 2.81926 11.9873 3.52519 11.6987 4.01914C11.5504 4.27315 11.2892 4.42476 11 4.42476C10.7108 4.42476 10.4496 4.27315 10.3013 4.01914C10.0129 3.52519 9.52077 2.81926 8.81413 2.26083C8.02139 1.63448 7.12358 1.31685 6.14587 1.31685Z"
                 fill="white" />
             </svg>
           </button>
-          <button class="burger header__burger-btn" type="button" aria-label="Открыть меню">
+          <button class="burger" type="button" aria-label="Открыть меню">
             <span class="burger__line"></span>
             <span class="burger__line"></span>
           </button>
@@ -101,13 +99,13 @@
       </div>
       <nav class="header__menu" aria-label="Категории отдыха">
         <ul class="header__menu-list">
-          <li class="header__menu-item"><a class="header__menu-link" href="#">Пляжный отдых</a></li>
-          <li class="header__menu-item"><a class="header__menu-link" href="#">Отдых с&nbsp;детьми</a></li>
-          <li class="header__menu-item"><a class="header__menu-link" href="#">Свадебное путешествие</a></li>
-          <li class="header__menu-item"><a class="header__menu-link" href="#">Спокойный отдых</a></li>
-          <li class="header__menu-item"><a class="header__menu-link" href="#">Экскурсионные туры</a></li>
-          <li class="header__menu-item"><a class="header__menu-link" href="#">На&nbsp;берегу океана</a></li>
-          <li class="header__menu-item"><a class="header__menu-link" href="#">Отдых в&nbsp;первый раз</a></li>
+          <li><a class="header__menu-link" href="#">Пляжный отдых</a></li>
+          <li><a class="header__menu-link" href="#">Отдых с&nbsp;детьми</a></li>
+          <li><a class="header__menu-link" href="#">Свадебное путешествие</a></li>
+          <li><a class="header__menu-link" href="#">Спокойный отдых</a></li>
+          <li><a class="header__menu-link" href="#">Экскурсионные туры</a></li>
+          <li><a class="header__menu-link" href="#">На&nbsp;берегу океана</a></li>
+          <li><a class="header__menu-link" href="#">Отдых в&nbsp;первый раз</a></li>
         </ul>
       </nav>
     </div>
@@ -117,10 +115,10 @@
     <div class="breadcrumbs">
       <div class="container">
         <ul class="breadcrumbs__list">
-          <li class="breadcrumbs__item">
+          <li>
             <a class="breadcrumbs__link" href="#" aria-label="Ссылка на главную страницу">Главная</a>
           </li>
-          <li class="breadcrumbs__item">
+          <li>
             <span class="breadcrumbs__link breadcrumbs__link--active">Галерея</span>
           </li>
         </ul>
@@ -132,7 +130,7 @@
       <div class="container">
         <h1 class="visually-hidden">Галерея фотографий направлений</h1>
         <div class="gallery__content">
-          <div class="gallery__main">
+          <div>
             <div class="gallery__grid">
               <figure class="gallery-card gallery-card--pos-1">
                 <a class="gallery-card__link" href="#">
@@ -203,10 +201,9 @@
 
           <nav class="gallery-nav" aria-labelledby="gallery-nav-title">
             <ul class="gallery-nav__list">
-              <li class="gallery-nav__item">
+              <li>
                 <a class="gallery-nav__link gallery-nav__link--active" href="#" aria-current="true">
-                  <svg class="gallery-nav__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-                    viewBox="0 0 11 17" aria-hidden="true">
+                  <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 11 17" aria-hidden="true">
                     <path
                       d="M7.91665 4.3L1.25 1.41667V0.625C1.25 0.283333 0.966667 0 0.625 0C0.283333 0 0 0.283333 0 0.625V16.0417C0 16.3833 0.283333 16.6667 0.625 16.6667C0.966667 16.6667 1.25 16.3833 1.25 16.0417V12.7417L8.09998 9.35833C8.09998 9.35833 8.09998 9.35833 8.10832 9.35833C9.49165 8.64167 10.2333 7.71667 10.1916 6.74167C10.15 5.76667 9.34165 4.9 7.91665 4.3Z"
                       fill="#9E5FC4" />
@@ -214,10 +211,9 @@
                   Все
                 </a>
               </li>
-              <li class="gallery-nav__item">
+              <li>
                 <a class="gallery-nav__link" href="#">
-                  <svg class="gallery-nav__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-                    viewBox="0 0 20 20" aria-hidden="true">
+                  <svg class="gallery-nav__icon" width="20" height="20" aria-hidden="true">
                     <mask id="mask0_2616_211" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
                       width="20" height="15">
                       <path
@@ -263,10 +259,9 @@
                   Доминикана
                 </a>
               </li>
-              <li class="gallery-nav__item">
+              <li>
                 <a class="gallery-nav__link" href="#">
-                  <svg class="gallery-nav__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-                    viewBox="0 0 20 20" aria-hidden="true">
+                  <svg class="gallery-nav__icon" width="20" height="20" aria-hidden="true">
                     <mask id="mask0_2616_232" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
                       width="20" height="15">
                       <path
@@ -293,10 +288,9 @@
                   Италия
                 </a>
               </li>
-              <li class="gallery-nav__item">
+              <li>
                 <a class="gallery-nav__link" href="#">
-                  <svg class="gallery-nav__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-                    viewBox="0 0 20 15" aria-hidden="true">
+                  <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_194" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
                       width="20" height="15">
                       <path
@@ -330,10 +324,9 @@
                   Куба
                 </a>
               </li>
-              <li class="gallery-nav__item">
+              <li>
                 <a class="gallery-nav__link" href="#">
-                  <svg class="gallery-nav__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-                    viewBox="0 0 20 15" aria-hidden="true">
+                  <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_247" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
                       width="20" height="15">
                       <path
@@ -364,10 +357,9 @@
                   Малайзия
                 </a>
               </li>
-              <li class="gallery-nav__item">
+              <li>
                 <a class="gallery-nav__link" href="#">
-                  <svg class="gallery-nav__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-                    viewBox="0 0 20 15" aria-hidden="true">
+                  <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_302" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
                       width="20" height="15">
                       <path
@@ -396,10 +388,9 @@
                   Таиланд
                 </a>
               </li>
-              <li class="gallery-nav__item">
+              <li>
                 <a class="gallery-nav__link" href="#">
-                  <svg class="gallery-nav__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-                    viewBox="0 0 20 15" aria-hidden="true">
+                  <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_287" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
                       width="20" height="15">
                       <path
@@ -430,10 +421,9 @@
                   Турция
                 </a>
               </li>
-              <li class="gallery-nav__item">
+              <li>
                 <a class="gallery-nav__link" href="#">
-                  <svg class="gallery-nav__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-                    viewBox="0 0 20 15" aria-hidden="true">
+                  <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_273" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
                       width="20" height="15">
                       <path
@@ -461,10 +451,9 @@
                   Россия
                 </a>
               </li>
-              <li class="gallery-nav__item">
+              <li>
                 <a class="gallery-nav__link" href="#">
-                  <svg class="gallery-nav__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-                    viewBox="0 0 20 15" aria-hidden="true">
+                  <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_262" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
                       width="20" height="15">
                       <path
@@ -503,10 +492,9 @@
                   Франция
                 </a>
               </li>
-              <li class="gallery-nav__item">
+              <li>
                 <a class="gallery-nav__link" href="#">
-                  <svg class="gallery-nav__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-                    viewBox="0 0 20 15" aria-hidden="true">
+                  <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_316" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
                       width="20" height="15">
                       <path
@@ -541,7 +529,7 @@
                 </a>
               </li>
             </ul>
-            <button class="btn btn--primary gallery-nav__btn" type="button">Подобрать туры</button>
+            <button class="btn btn--primary" type="button">Подобрать туры</button>
           </nav>
         </div>
       </div>
@@ -551,9 +539,8 @@
   <footer class="footer">
     <div class="container">
       <div class="footer__content">
-        <a class="footer__logo-link" href="#" aria-label="Ссылка на главную">
-          <svg xmlns="http://www.w3.org/2000/svg" width="140" height="40" viewBox="0 0 140 40" fill="none"
-            aria-hidden="true">
+        <a href="#" aria-label="Ссылка на главную">
+          <svg width="140" height="40" fill="none" aria-hidden="true">
             <path d="M139.568 14.27V26H136.984V14.27H139.568Z" fill="white" />
             <path
               d="M131.1 14.27V23.042C131.1 23.3253 131.179 23.5406 131.338 23.688C131.496 23.8353 131.723 23.909 132.018 23.909H136.115L136.234 25.864C135.429 25.9546 134.585 26.0056 133.701 26.017C132.828 26.0396 131.955 26.051 131.083 26.051C130.233 26.051 129.587 25.8243 129.145 25.371C128.714 24.9063 128.499 24.317 128.499 23.603V14.27H131.1Z"
@@ -603,10 +590,9 @@
           <p class="footer__info-description">ежедневно с&nbsp;10:00 до&nbsp;21:00</p>
         </div>
         <ul class="social">
-          <li class="social__list">
+          <li>
             <a class="social__link" href="#" aria-label="Ссылка на youtube">
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"
-                aria-hidden="true">
+              <svg width="20" height="20" fill="none" aria-hidden="true">
                 <path
                   d="M18.9906 5.49952C18.7745 4.69629 18.1412 4.06315 17.3381 3.84686C15.8708 3.44531 10.0018 3.44531 10.0018 3.44531C10.0018 3.44531 4.13284 3.44531 2.66557 3.83155C1.87793 4.0477 1.2292 4.69643 1.01305 5.49952C0.626953 6.96664 0.626953 10.0093 0.626953 10.0093C0.626953 10.0093 0.626953 13.0673 1.01305 14.5191C1.22934 15.3222 1.86248 15.9555 2.66571 16.1718C4.14829 16.5733 10.0019 16.5733 10.0019 16.5733C10.0019 16.5733 15.8708 16.5733 17.3381 16.1871C18.1413 15.971 18.7745 15.3377 18.9908 14.5346C19.3769 13.0673 19.3769 10.0248 19.3769 10.0248C19.3769 10.0248 19.3923 6.96664 18.9906 5.49952Z"
                   fill="#9E5FC4" />
@@ -614,10 +600,9 @@
               </svg>
             </a>
           </li>
-          <li class="social__list">
+          <li>
             <a class="social__link" href="#" aria-label="Ссылка на вконтакте">
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none"
-                aria-hidden="true">
+              <svg width="20" height="20" aria-hidden="true">
                 <path fill-rule="evenodd" clip-rule="evenodd"
                   d="M18.7447 4.95695C18.8722 4.50164 18.7447 4.16699 18.1382 4.16699H16.1325C15.6225 4.16699 15.3875 4.45605 15.26 4.77489C15.26 4.77489 14.24 7.43872 12.795 9.16908C12.3276 9.66997 12.1151 9.82916 11.8601 9.82916C11.7326 9.82916 11.5481 9.66998 11.5481 9.21467V4.95695C11.5481 4.41046 11.4001 4.16699 10.975 4.16699H7.82325C7.50463 4.16699 7.31295 4.42059 7.31295 4.66098C7.31295 5.17908 8.03528 5.29851 8.10977 6.75561V9.9205C8.10977 10.6144 7.99287 10.7402 7.73786 10.7402C7.05794 10.7402 5.40411 8.06427 4.42305 5.00254C4.23079 4.40739 4.03796 4.16699 3.52537 4.16699H1.51969C0.946641 4.16699 0.832031 4.45605 0.832031 4.77489C0.832031 5.3441 1.5121 8.16743 3.99814 11.9014C5.65568 14.4512 7.99058 15.8337 10.1154 15.8337C11.3905 15.8337 11.5481 15.5266 11.5481 14.9978V13.0705C11.5481 12.4565 11.6688 12.334 12.0724 12.334C12.3701 12.334 12.88 12.4933 14.0701 13.7228C15.4299 15.1797 15.654 15.8337 16.419 15.8337H18.4247C18.9977 15.8337 19.2843 15.5266 19.1189 14.9207C18.9381 14.3168 18.2889 13.4409 17.4273 12.4023C16.9598 11.8102 16.2586 11.1727 16.0462 10.854C15.7487 10.4441 15.8336 10.2621 16.0462 9.89794C16.0462 9.89794 18.4897 6.20943 18.7447 4.9571V4.95695Z"
                   fill="#9E5FC4" />

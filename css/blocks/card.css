@@ -18,6 +18,8 @@
     text-align: right;
     font-size: 13px;
     line-height: 15px;
+    max-width: 100%;
+    overflow-wrap: break-word;
 }
 
 /* Позиционирование через span (высота блока / 10) */

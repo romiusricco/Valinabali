@@ -42,6 +42,10 @@
     line-height: 20px;
 }
 
+.header__city-text {
+    overflow-wrap: break-word;
+}
+
 .header__city-point {
     text-decoration: underline;
 }
@@ -56,6 +60,7 @@
     align-items: center;
     gap: 30px;
     justify-self: end;
+    min-width: 0;
 }
 
 .header__city-link {
@@ -86,4 +91,5 @@
 
 .header__menu-link {
     white-space: normal;
+    overflow-wrap: break-word;
 }
