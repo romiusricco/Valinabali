@@ -1,7 +1,6 @@
 # Valinabali
 
-Статический проект на HTML и CSS с галереей фотографий.  
-В галерее есть сетка фотографий и навигация по странам.
+Статический проект на HTML и CSS — страница галереи фотографий турагентства.
 
 ## Демо
 
@@ -13,15 +12,17 @@
 
 ## Стек
 
-- HTML
-- CSS
+- HTML5
+- CSS3 (Grid, Flexbox, Custom Properties)
+- Инлайн SVG (без спрайтов)
 
 ## Возможности
 
-- Галерея фотографий с сеткой и навигацией по странам.
-- Шапка проекта с навигацией.
-- SVG-спрайт с иконками и флагами.
-- Утилитарный класс `container`.
+- Адаптивная шапка с гридом `1fr auto 1fr` и переносом пунктов меню.
+- Галерея на CSS Grid с гибкой сеткой (`grid-row: span N`).
+- Навигация по странам с инлайн-иконками флагов.
+- Хлебные крошки и подвал в архивной разметке.
+- Защита от переполнения длинным текстом (`overflow-wrap: break-word`).
 
 ## Структура проекта
 
@@ -30,6 +31,8 @@ css/
 ├── blocks/
 │   ├── breadcrumbs.css
 │   ├── btn.css
+│   ├── burger.css
+│   ├── card.css
 │   ├── footer.css
 │   ├── gallery-nav.css
 │   ├── gallery.css
@@ -42,14 +45,6 @@ css/
 │   └── visually-hidden.css
 └── style.css
 fonts/
-├── Exo2-Bold.woff
-├── Exo2-Bold.woff2
-├── Exo2-Medium.woff
-├── Exo2-Medium.woff2
-├── Exo2-Regular.woff
-├── Exo2-Regular.woff2
-├── Exo2-SemiBold.woff
-└── Exo2-SemiBold.woff2
 gallery.html
 images/
 ├── abu-dabi.jpg
@@ -60,33 +55,5 @@ images/
 ├── nusa_penida.jpg
 ├── park_tailand.jpg
 ├── rice_bali.jpg
-├── sunset_maldive.jpg
-├── sprite.svg
-└── sprite/
-    ├── burger.svg
-    ├── flag.svg
-    ├── flag_cuba.svg
-    ├── flag_dominicana.svg
-    ├── flag_france.svg
-    ├── flag_italy.svg
-    ├── flag_japan.svg
-    ├── flag_malasiya.svg
-    ├── flag_russia.svg
-    ├── flag_tailand.svg
-    ├── flag_turkey.svg
-    ├── heart.svg
-    ├── location.svg
-    ├── logo.svg
-    ├── vk.svg
-    └── youtube.svg
+└── sunset_maldive.jpg
 ```
-
-## О доработке
-
-Исходник находится в `base/original` (тег `original-source`).  
-Детали изменений — в [CHANGES.md](./CHANGES.md).  
-Сравнение: `compare/original-source...main`.
-
-## Лицензия
-
-Лицензия в предоставленных данных не указана.
