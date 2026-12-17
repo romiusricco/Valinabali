@@ -4,7 +4,7 @@
   margin: 0;
   display: flex;
   justify-content: flex-end;
-  gap: 15px
+  gap: 15px;
 }
 
 .social__link {
