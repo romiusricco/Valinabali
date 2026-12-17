@@ -20,8 +20,11 @@
     color: #242424;
     font-size: 16px;
     line-height: 20px;
-    min-width: 0;
-    overflow-wrap: break-word;
+}
+
+.gallery-nav__link--active {
+    color: #9e5fc4;
+    font-weight: 700;
 }
 
 .gallery-nav__icon {

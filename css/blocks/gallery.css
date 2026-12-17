@@ -12,12 +12,7 @@
 .gallery__grid {
     display: grid;
     grid-template-columns: repeat(7, 1fr);
-    grid-auto-rows: 10px;
     column-gap: 20px;
-    row-gap: 0;
-    margin-bottom: 18px;
-}
-
-.gallery__show-more {
-    width: 100%;
+    row-gap: 20px;
+    margin-bottom: 28px;
 }

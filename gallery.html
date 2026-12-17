@@ -16,19 +16,19 @@
       <div class="header__top">
         <nav class="header__nav" aria-label="Основная навигация">
           <ul class="header__nav-list">
-            <li>
+            <li class="header__nav-item">
               <a class="header__nav-link" href="#">О&nbsp;турагентстве</a>
             </li>
-            <li>
+            <li class="header__nav-item">
               <a class="header__nav-link" href="#">Безопасность</a>
             </li>
-            <li>
-              <a class="header__nav-link" href="#" aria-current="page">Галерея</a>
+            <li class="header__nav-item">
+              <a class="header__nav-link header__nav-link--active" href="#" aria-current="page">Галерея</a>
             </li>
           </ul>
         </nav>
         <a class="header__logo-link" href="#" aria-label="Valinabali — на главную">
-          <svg width="140" height="40" fill="none" aria-hidden="true">
+          <svg class="header__logo" width="140" height="40" fill="none" aria-hidden="true">
             <path d="M139.568 14.27V26H136.984V14.27H139.568Z" fill="white" />
             <path
               d="M131.1 14.27V23.042C131.1 23.3253 131.179 23.5406 131.338 23.688C131.496 23.8353 131.723 23.909 132.018 23.909H136.115L136.234 25.864C135.429 25.9546 134.585 26.0056 133.701 26.017C132.828 26.0396 131.955 26.051 131.083 26.051C130.233 26.051 129.587 25.8243 129.145 25.371C128.714 24.9063 128.499 24.317 128.499 23.603V14.27H131.1Z"
@@ -85,7 +85,7 @@
             <span class="header__city-text">Вылет из&nbsp;<span class="header__city-point">Новосибирска</span></span>
           </a>
           <button class="header__favorite-btn" type="button" aria-label="Избранное">
-            <svg width="22" height="20" aria-hidden="true">
+            <svg class="header__favorite-icon" width="22" height="20" aria-hidden="true">
               <path
                 d="M11 20C10.6868 20 10.3848 19.8841 10.1495 19.6734C9.26077 18.8794 8.40392 18.1331 7.64793 17.4749L7.64407 17.4714C5.42766 15.5415 3.5137 13.8747 2.18201 12.2329C0.693375 10.3974 0 8.65708 0 6.75591C0 4.90876 0.619858 3.20464 1.74527 1.95726C2.88411 0.695126 4.44676 0 6.14587 0C7.4158 0 8.57881 0.410249 9.60251 1.21926C10.1191 1.62762 10.5874 2.1274 11 2.71036C11.4127 2.1274 11.8809 1.62762 12.3977 1.21926C13.4214 0.410249 14.5844 0 15.8543 0C17.5532 0 19.1161 0.695126 20.2549 1.95726C21.3803 3.20464 22 4.90876 22 6.75591C22 8.65708 21.3068 10.3974 19.8182 12.2327C18.4865 13.8747 16.5727 15.5413 14.3566 17.4711C13.5993 18.1304 12.7411 18.8778 11.8503 19.6738C11.6152 19.8841 11.313 20 11 20ZM6.14587 1.31685C4.81099 1.31685 3.5847 1.86121 2.6926 2.84979C1.78723 3.85329 1.28856 5.24046 1.28856 6.75591C1.28856 8.35489 1.87015 9.78493 3.17415 11.3927C4.43451 12.9467 6.30919 14.5791 8.47978 16.4693L8.48381 16.4727C9.24265 17.1336 10.1029 17.8827 10.9982 18.6826C11.8988 17.8812 12.7604 17.1308 13.5207 16.469C15.6911 14.5788 17.5657 12.9467 18.826 11.3927C20.1299 9.78493 20.7114 8.35489 20.7114 6.75591C20.7114 5.24046 20.2128 3.85329 19.3074 2.84979C18.4155 1.86121 17.189 1.31685 15.8543 1.31685C14.8764 1.31685 13.9786 1.63448 13.1859 2.26083C12.4794 2.81926 11.9873 3.52519 11.6987 4.01914C11.5504 4.27315 11.2892 4.42476 11 4.42476C10.7108 4.42476 10.4496 4.27315 10.3013 4.01914C10.0129 3.52519 9.52077 2.81926 8.81413 2.26083C8.02139 1.63448 7.12358 1.31685 6.14587 1.31685Z"
                 fill="white" />
@@ -99,13 +99,13 @@
       </div>
       <nav class="header__menu" aria-label="Категории отдыха">
         <ul class="header__menu-list">
-          <li><a class="header__menu-link" href="#">Пляжный отдых</a></li>
-          <li><a class="header__menu-link" href="#">Отдых с&nbsp;детьми</a></li>
-          <li><a class="header__menu-link" href="#">Свадебное путешествие</a></li>
-          <li><a class="header__menu-link" href="#">Спокойный отдых</a></li>
-          <li><a class="header__menu-link" href="#">Экскурсионные туры</a></li>
-          <li><a class="header__menu-link" href="#">На&nbsp;берегу океана</a></li>
-          <li><a class="header__menu-link" href="#">Отдых в&nbsp;первый раз</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="#">Пляжный отдых</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="#">Отдых с&nbsp;детьми</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="#">Свадебное путешествие</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="#">Спокойный отдых</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="#">Экскурсионные туры</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="#">На&nbsp;берегу океана</a></li>
+          <li class="header__menu-item"><a class="header__menu-link" href="#">Отдых в&nbsp;первый раз</a></li>
         </ul>
       </nav>
     </div>
@@ -115,10 +115,10 @@
     <div class="breadcrumbs">
       <div class="container">
         <ul class="breadcrumbs__list">
-          <li>
+          <li class="breadcrumbs__item">
             <a class="breadcrumbs__link" href="#" aria-label="Ссылка на главную страницу">Главная</a>
           </li>
-          <li>
+          <li class="breadcrumbs__item">
             <span class="breadcrumbs__link breadcrumbs__link--active">Галерея</span>
           </li>
         </ul>
@@ -130,7 +130,7 @@
       <div class="container">
         <h1 class="visually-hidden">Галерея фотографий направлений</h1>
         <div class="gallery__content">
-          <div>
+          <div class="gallery__main">
             <div class="gallery__grid">
               <figure class="gallery-card gallery-card--pos-1">
                 <a class="gallery-card__link" href="#">
@@ -196,12 +196,12 @@
                 <figcaption class="gallery-card__caption">Национальный парк Као&nbsp;Сок, Таиланд</figcaption>
               </figure>
             </div>
-            <button class="btn btn--outline gallery__show-more" type="button">Показать ещё</button>
+            <button class="btn btn--outline" type="button">Показать ещё</button>
           </div>
 
-          <nav class="gallery-nav" aria-labelledby="gallery-nav-title">
+          <nav class="gallery-nav" aria-label="Навигация по странам">
             <ul class="gallery-nav__list">
-              <li>
+              <li class="gallery-nav__item">
                 <a class="gallery-nav__link gallery-nav__link--active" href="#" aria-current="true">
                   <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 11 17" aria-hidden="true">
                     <path
@@ -211,9 +211,9 @@
                   Все
                 </a>
               </li>
-              <li>
+              <li class="gallery-nav__item">
                 <a class="gallery-nav__link" href="#">
-                  <svg class="gallery-nav__icon" width="20" height="20" aria-hidden="true">
+                  <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_211" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
                       width="20" height="15">
                       <path
@@ -259,9 +259,9 @@
                   Доминикана
                 </a>
               </li>
-              <li>
+              <li class="gallery-nav__item">
                 <a class="gallery-nav__link" href="#">
-                  <svg class="gallery-nav__icon" width="20" height="20" aria-hidden="true">
+                  <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_232" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
                       width="20" height="15">
                       <path
@@ -288,7 +288,7 @@
                   Италия
                 </a>
               </li>
-              <li>
+              <li class="gallery-nav__item">
                 <a class="gallery-nav__link" href="#">
                   <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_194" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
@@ -324,7 +324,7 @@
                   Куба
                 </a>
               </li>
-              <li>
+              <li class="gallery-nav__item">
                 <a class="gallery-nav__link" href="#">
                   <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_247" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
@@ -357,7 +357,7 @@
                   Малайзия
                 </a>
               </li>
-              <li>
+              <li class="gallery-nav__item">
                 <a class="gallery-nav__link" href="#">
                   <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_302" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
@@ -388,7 +388,7 @@
                   Таиланд
                 </a>
               </li>
-              <li>
+              <li class="gallery-nav__item">
                 <a class="gallery-nav__link" href="#">
                   <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_287" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
@@ -421,7 +421,7 @@
                   Турция
                 </a>
               </li>
-              <li>
+              <li class="gallery-nav__item">
                 <a class="gallery-nav__link" href="#">
                   <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_273" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
@@ -451,7 +451,7 @@
                   Россия
                 </a>
               </li>
-              <li>
+              <li class="gallery-nav__item">
                 <a class="gallery-nav__link" href="#">
                   <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_262" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
@@ -492,7 +492,7 @@
                   Франция
                 </a>
               </li>
-              <li>
+              <li class="gallery-nav__item">
                 <a class="gallery-nav__link" href="#">
                   <svg class="gallery-nav__icon" width="20" height="20" viewBox="0 0 20 15" aria-hidden="true">
                     <mask id="mask0_2616_316" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0"
@@ -539,7 +539,7 @@
   <footer class="footer">
     <div class="container">
       <div class="footer__content">
-        <a href="#" aria-label="Ссылка на главную">
+        <a class="footer__logo-link" href="#" aria-label="Ссылка на главную">
           <svg width="140" height="40" fill="none" aria-hidden="true">
             <path d="M139.568 14.27V26H136.984V14.27H139.568Z" fill="white" />
             <path
@@ -590,7 +590,7 @@
           <p class="footer__info-description">ежедневно с&nbsp;10:00 до&nbsp;21:00</p>
         </div>
         <ul class="social">
-          <li>
+          <li class="social__list">
             <a class="social__link" href="#" aria-label="Ссылка на youtube">
               <svg width="20" height="20" fill="none" aria-hidden="true">
                 <path
@@ -600,7 +600,7 @@
               </svg>
             </a>
           </li>
-          <li>
+          <li class="social__list">
             <a class="social__link" href="#" aria-label="Ссылка на вконтакте">
               <svg width="20" height="20" aria-hidden="true">
                 <path fill-rule="evenodd" clip-rule="evenodd"

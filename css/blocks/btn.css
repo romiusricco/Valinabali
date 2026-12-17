@@ -3,8 +3,8 @@
     align-items: center;
     justify-content: center;
     width: 100%;
-    padding: 14px 28px;
-    border: none;
+    padding: 13px;
+    border: 1px solid transparent;
     background: none;
     font: inherit;
     color: inherit;
@@ -16,7 +16,7 @@
 }
 
 .btn--outline {
-    border: 1px solid #9e5fc4;
+    border-color: #9e5fc4;
     color: #9e5fc4;
 }
 
